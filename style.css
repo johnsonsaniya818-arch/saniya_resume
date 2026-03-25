@@ -1,0 +1,19 @@
+.resume {
+        width: 210mm;
+        height: 297mm;
+        margin: 30px auto;
+        display: flex;
+      }
+
+      .profile-img {
+        width: 120px;
+        height: 120px;
+      }
+
+      .b-clr {
+        background-color: rgba(14, 15, 15, 0.982);
+      }
+
+      .b-clr2 {
+        background-color: white;
+      }
